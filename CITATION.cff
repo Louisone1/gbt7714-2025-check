@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "gbt7714-2025-check: Deterministic GB/T 7714-2025 Reference Linter and Crossref DOI/Retraction Verifier"
+message: "If you use this software in manuscript screening or copyediting workflows, please cite it as below."
+type: software
+authors:
+  - name: "QKCLAW Team"
+    website: "https://qkclaw.com"
+repository-code: "https://github.com/Louisone1/gbt7714-2025-check"
+url: "https://qkclaw.com/tools/ref-quickcheck/"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-06"
+keywords:
+  - gbt7714-2025
+  - bibliography
+  - doi
+  - crossref
+  - retraction
+  - academic-publishing

@@ -1,0 +1,37 @@
+{
+  "title": "gbt7714-2025-check: Deterministic GB/T 7714-2025 Reference Linter and Crossref DOI/Retraction Verifier",
+  "upload_type": "software",
+  "description": "Zero-dependency Python library and CLI for linting GB/T 7714-2025 academic references (broken PDF-copied DOI whitespace, missing access dates for [EB/OL]/[DS/OL], hyphen vs en-dash page ranges, et al. punctuation, and document type markers) with optional live Crossref REST API DOI resolution and retraction detection.",
+  "creators": [
+    {
+      "name": "QKCLAW Team",
+      "affiliation": "QKCLAW Academic Editorial Research"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "GB/T 7714-2025",
+    "bibliography",
+    "DOI verification",
+    "Crossref",
+    "retraction screening",
+    "academic publishing"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://qkclaw.com/tools/ref-quickcheck/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://qkclaw.com/en/tools/doi-retraction-checker/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://qkclaw.com/guides/gbt7714-2025/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

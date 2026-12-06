@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gbt7714-2025-check"
+version = "0.1.0"
+description = "Zero-dependency GB/T 7714-2025 reference format linter and Crossref DOI / retraction verifier for academic manuscripts."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+  {name = "QKCLAW Team", email = "hello@qkclaw.com"}
+]
+keywords = [
+  "gbt7714",
+  "gbt7714-2025",
+  "bibliography",
+  "citations",
+  "doi",
+  "crossref",
+  "retraction",
+  "academic-publishing",
+  "editorial-screening",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Text Processing",
+]
+
+[project.urls]
+Homepage = "https://qkclaw.com/tools/ref-quickcheck/"
+"English Web Tool" = "https://qkclaw.com/en/tools/doi-retraction-checker/"
+Documentation = "https://qkclaw.com/guides/gbt7714-2025/"
+Repository = "https://github.com/Louisone1/gbt7714-2025-check"
+"Bug Tracker" = "https://github.com/Louisone1/gbt7714-2025-check/issues"
+
+[project.scripts]
+gbt7714-check = "gbt7714_check.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

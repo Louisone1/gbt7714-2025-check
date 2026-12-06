@@ -8,6 +8,7 @@ authors:
 repository-code: "https://github.com/Louisone1/gbt7714-2025-check"
 url: "https://qkclaw.com/tools/ref-quickcheck/"
 license: MIT
+doi: "10.5281/zenodo.24890110"
 version: "0.1.0"
 date-released: "2026-12-06"
 keywords:

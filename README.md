@@ -1,5 +1,7 @@
 # gbt7714-2025-check
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24890110.svg)](https://doi.org/10.5281/zenodo.24890110) [![PyPI version](https://img.shields.io/pypi/v/gbt7714-2025-check.svg)](https://pypi.org/project/gbt7714-2025-check/) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Zero-dependency Python library and CLI for linting **GB/T 7714—2025** academic references and verifying DOIs / retraction notices against the public **Crossref REST API**.
 
 > **Prefer a zero-install, zero-upload browser tool?**
@@ -16,6 +18,10 @@ Zero-dependency Python library and CLI for linting **GB/T 7714—2025** academic
 6. **Optional Live Crossref Verification (`--verify-crossref`)**: flags hallucinated/dead DOIs (`404`), **Retraction** / **Expression of Concern** notices (`updated-by` / `update-to`), and publication-year mismatches.
 
 ## Quick Start
+
+```bash
+pip install gbt7714-2025-check
+```
 
 ```bash
 PYTHONPATH=src python3 -m gbt7714_check.cli --file refs.txt
@@ -38,3 +44,9 @@ print(rep.status, [i.code for i in rep.issues])
 ## License
 
 MIT — see [LICENSE](LICENSE). Maintained by the QKCLAW Team.
+
+## Citation
+
+If you use `gbt7714-2025-check` in reference verification or editorial workflows, please cite:
+
+> QKCLAW Team (2026). *gbt7714-2025-check: Deterministic GB/T 7714-2025 Reference Linter and Crossref DOI/Retraction Verifier* (Version 0.1.0). Zenodo. https://doi.org/10.5281/zenodo.24890110 (Concept DOI for all versions: https://doi.org/10.5281/zenodo.24890109)

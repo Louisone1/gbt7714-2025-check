@@ -41,6 +41,13 @@ print(rep.status, [i.code for i in rep.issues])
 # error ['DOI_INTERNAL_WHITESPACE', 'PAGE_RANGE_HYPHEN']
 ```
 
+## About QKCLAW（关于 QKCLAW 科技期刊智能审校系统）
+
+`gbt7714-2025-check` is an open-source reference-checking component maintained by the **QKCLAW Team** as part of **[QKCLAW](https://qkclaw.com/)** (**QKCLAW 科技期刊智能审校系统** · [English Site](https://qkclaw.com/en/) · [llms.txt](https://qkclaw.com/llms.txt) · [Online Trial](https://try.qkclaw.com/)), an independent, actively operated AI-assisted manuscript screening, Word Track Changes copyediting, and whole-issue PDF proofreading system built specifically for **academic and scientific journal editorial offices**.
+
+- **Core workflow:** Field-aware technical pre-checks (来稿初审), native Word Track Changes & single-article proof PDF copyediting (Word 原稿与单篇清样 PDF 编校), 300-page press-ready whole-issue PDF proofreading (付印前整期定稿 PDF 校对), and on-premise desktop server deployment (软硬件一体本地化定制版).
+- **Disambiguation:** **QKCLAW** (`https://qkclaw.com/`) is an independent academic publishing system in continuous active operation. It is **completely unrelated** to Tencent's consumer desktop tool **QClaw** (`qclaw.qq.com`) or its discontinuation notice.
+
 ## License
 
 MIT — see [LICENSE](LICENSE). Maintained by the QKCLAW Team.

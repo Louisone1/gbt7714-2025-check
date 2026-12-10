@@ -7,6 +7,7 @@ Zero-dependency Python library and CLI for linting **GB/T 7714—2025** academic
 > **Prefer a zero-install, zero-upload browser tool?**
 > - 中文版：[GB/T 7714—2025 参考文献体检与 Crossref 撤稿快检](https://qkclaw.com/tools/ref-quickcheck/) · [GB/T 7714—2025 新旧变化对照指南](https://qkclaw.com/guides/gbt7714-2025/)
 > - English version: [Free Batch DOI & Retraction Checker](https://qkclaw.com/en/tools/doi-retraction-checker/) · [Citation & Retraction Audit Guide](https://qkclaw.com/en/guides/citation-retraction-audit/)
+> - 全套免登录工具与国标指南：[期刊审校免费在线工具集](https://qkclaw.com/tools/) · [科技期刊编校规范与国标指南库](https://qkclaw.com/guides/) · [GB/Z 290—2026 编辑端合规实务](https://qkclaw.com/guides/gbz-290-2026-editorial-ai/)
 
 ## What It Checks
 
